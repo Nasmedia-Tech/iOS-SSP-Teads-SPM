@@ -16,7 +16,7 @@ let package = Package(
         // SSP AdMixerMediation SDK
         .package(
             url: "https://github.com/Nasmedia-Tech/iOS-SSP-Mediation-SPM.git",
-            from: "2.4.5"
+            from: "2.7.0"
         )
     ],
     targets: [
