@@ -33,8 +33,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AdMixerMediationTeadsBinary",
-            url: "https://github.com/Nasmedia-Tech/iOS-SSP-Teads-SPM/releases/download/1.1.2/AdMixerMediationTeads1.1.2.xcframework.zip",
-            checksum: "584ac77ef2746a9e4ff4c1c33e2d1f392f1415b4ab7c8a367525f789dfe43788"
+            url: "https://github.com/Nasmedia-Tech/iOS-SSP-Teads-SPM/releases/download/1.1.3/AdMixerMediationTeads1.1.3.xcframework.zip",
+            checksum: "4dbcef6ce3a9553328d3cf3beae4cb3ad099e044a5e98b47b4a37f4b74412794"
         ),
         .binaryTarget(
             name: "TeadsSDK", //Teads v6.2.0
